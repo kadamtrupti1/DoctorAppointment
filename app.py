@@ -8,7 +8,7 @@ def get_connection():
     return mysql.connector.connect(
         host="127.0.0.1",
         user="root",
-        password="Trupti@123",
+        password="YOUR_MYSQL_PASSWORD",
         database="doctor_appointment",
         port=3306
     )
