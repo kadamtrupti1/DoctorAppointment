@@ -1,0 +1,4 @@
+edd
+Flask
+flask-cors
+mysql-connector-python
